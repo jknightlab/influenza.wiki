@@ -1,6 +1,3 @@
-# Functional Genomic Response to Influenza Challenge
-
-
 ## Overview
 Influenza viruses are highly infectious RNA viruses that can cause acute 
 respiratory illness. Influenza challenge studies can be used to test the 
