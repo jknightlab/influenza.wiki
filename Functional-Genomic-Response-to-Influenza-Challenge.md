@@ -30,7 +30,7 @@ define these subjects.
 | **Organism part**  | Blood |
 | **Cell type**      | Whole blood |
 | **Experimental conditions** | 11 subjects were vaccinated with MVA-NP+M1 thirty days before challenge. |
-| **Phenotype**      | See attached file for symptom score, seroconversion and viral shedding |
+| **Phenotype**      | See [here](https://github.com/jknightlab/influenza/wiki/FLU002-volunteer-numbers-&-disease-symptoms) for symptom score, seroconversion and viral shedding |
 | **Sample source**  | Whole blood collected in PAXgene tubes prior to influenza challenge (30 days after vaccination) and then at three further time points (12, 24 and 48 hours post-challenge) |
 
 
