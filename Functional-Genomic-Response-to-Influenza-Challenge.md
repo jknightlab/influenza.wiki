@@ -1,4 +1,4 @@
-# Function Genomic Response to Influenza challenge
+# Functional Genomic Response to Influenza Challenge
 
 
 ## Overview
